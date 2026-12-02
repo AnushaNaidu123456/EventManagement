@@ -5,6 +5,9 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.time.LocalDate;
+import java.time.LocalTime;
+
 @Entity
 @Data
 @AllArgsConstructor
@@ -16,8 +19,8 @@ public class Events {
     private String event_name;
     private String event_description;
     private String venue;
-    private String event_date;
-    private String event_time;
+    private LocalDate event_date;
+    private LocalTime event_time;
     private Integer total_seats;
     private Double ticket_price;
     private String event_status;

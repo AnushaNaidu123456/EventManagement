@@ -24,9 +24,9 @@ public class Bookings {
     @ManyToOne
     @JoinColumn(name = "event_id")
     private Events events;
-    //@ManyToOne
-    //@JoinColumn(name ="coupon_id")
-   //private Coupon coupon;
+    @ManyToOne
+    @JoinColumn(name ="coupon_id")
+    private Coupon coupon;
 
     private Integer quantity;
     private Double total_amount;
