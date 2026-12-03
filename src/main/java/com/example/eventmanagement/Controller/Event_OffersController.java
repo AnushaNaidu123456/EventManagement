@@ -9,12 +9,12 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/Eventoffers")
+@RequestMapping("/eventoffers")
 public class Event_OffersController {
     @Autowired
     Event_OffersService eventOffersService;
 
-    @PostMapping("/insertall")
+    @PostMapping("/insertmany")
     public List<Event_Offers> insertall(@RequestBody List<Event_Offers> event_offers)
     {
         return eventOffersService.insertall(event_offers);
