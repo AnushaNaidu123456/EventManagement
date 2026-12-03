@@ -8,12 +8,12 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/Coupon")
+@RequestMapping("/coupon")
 public class CouponController {
     @Autowired
     CouponService couponService;
 
-    @PutMapping("/insertall")
+    @PostMapping("/insertmany")
     public List<Coupon> insertmany(@RequestBody List<Coupon> coupons)
     {
         return couponService.insertmany(coupons);
